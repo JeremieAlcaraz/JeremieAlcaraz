@@ -50,7 +50,7 @@ Less noise, better tools, more clarity. That's the thread running through everyt
 ## 📫 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/jeremiealcaraz/" target="_blank"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="50" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/jeremie-alcaraz/" target="_blank"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="50" alt="LinkedIn" /></a>
   <a href="https://x.com/jeremiealc" target="_blank"><img src="https://img.icons8.com/fluency/96/twitterx--v1.png" width="50" alt="X" /></a>
   <a href="mailto:hello@jeremiealcaraz.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="50" alt="Email" /></a>
 </p>
