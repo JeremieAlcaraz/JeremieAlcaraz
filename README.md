@@ -2,6 +2,8 @@
 
 # Hi, I'm Jérémie 👋
 
+<img src="https://readme-typing-svg.herokuapp.com?color=%23A6ADC8&size=28&center=true&vCenter=true&width=600&height=50&lines=Building+tools+for+AI+agents;Building+calm+systems;Designing+tools+for+thinking;Automating+the+boring;Exploring+AI+workflows" alt="Building tools for AI agents, calm systems and AI workflows" />
+
 **I build tools for AI agents and for calm, soft productivity.**
 
 AI & automation trainer · Notion Ambassador · [jeremiealcaraz.com](https://jeremiealcaraz.com)
@@ -52,12 +54,6 @@ Less noise, better tools, more clarity. That's the thread running through everyt
   <a href="https://x.com/jeremiealc" target="_blank"><img src="https://img.icons8.com/fluency/96/twitterx--v1.png" width="50" alt="X" /></a>
   <a href="mailto:hello@jeremiealcaraz.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="50" alt="Email" /></a>
 </p>
-
----
-
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=%23A6ADC8&size=28&center=true&vCenter=true&width=600&height=50&lines=Building+tools+for+AI+agents;Building+calm+systems;Designing+tools+for+thinking;Automating+the+boring;Exploring+AI+workflows" alt="Building tools for AI agents, calm systems and AI workflows" />
-</div>
 
 ---
 
