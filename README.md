@@ -45,9 +45,21 @@ I teach n8n, Notion and AI workflows, and I build the tools I want my students a
 
 Less noise, better tools, more clarity. That's the thread running through everything above, and the one behind [**soft-ui-lab**](https://github.com/JeremieAlcaraz/soft-ui-lab) (gentle React components on one set of design tokens), [**ai-react-email**](https://github.com/JeremieAlcaraz/ai-react-email) (a soft pastel newsletter template) and [**j12zdotcom**](https://github.com/JeremieAlcaraz/j12zdotcom), the source of my site.
 
-## 📫 Contact
+## 📫 Connect with Me
 
-[LinkedIn](https://www.linkedin.com/in/jeremiealcaraz/) · [jeremiealcaraz.com](https://jeremiealcaraz.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/jeremiealcaraz/" target="_blank"><img src="https://img.icons8.com/fluency/96/linkedin.png" width="50" alt="LinkedIn" /></a>
+  <a href="https://x.com/jeremiealc" target="_blank"><img src="https://img.icons8.com/fluency/96/twitterx--v1.png" width="50" alt="X" /></a>
+  <a href="mailto:hello@jeremiealcaraz.com"><img src="https://img.icons8.com/fluency/96/gmail-new.png" width="50" alt="Email" /></a>
+</p>
+
+---
+
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?color=%23A6ADC8&size=28&center=true&vCenter=true&width=600&height=50&lines=Building+tools+for+AI+agents;Building+calm+systems;Designing+tools+for+thinking;Automating+the+boring;Exploring+AI+workflows" alt="Building tools for AI agents, calm systems and AI workflows" />
+</div>
+
+---
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JeremieAlcaraz/JeremieAlcaraz/output/github-contribution-grid-snake-dark.svg">
